@@ -56,7 +56,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .logo-mark{width:38px;height:38px;border-radius:11px;background:#FF6B47;color:#FFFBF5;display:grid;place-items:center;font-family:var(--body);font-weight:800;font-size:17px;letter-spacing:-.03em}
 .logo-text{font-family:var(--display);font-weight:700;font-size:15px}
 .nav{display:flex;gap:2px;margin-left:auto}
-.nav a{text-decoration:none;font-weight:600;font-size:14px;padding:8px 11px;border-radius:999px;color:var(--muted)}
+.nav a{white-space:nowrap;text-decoration:none;font-weight:600;font-size:14px;padding:8px 11px;border-radius:999px;color:var(--muted)}
 .nav a:hover{color:var(--text);background:var(--line)}
 .tools{display:flex;gap:8px;margin-left:8px}
 .seg{display:flex;border:1px solid var(--line2);border-radius:999px;padding:3px}
@@ -64,7 +64,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .seg button[aria-pressed="true"]{background:var(--text);color:var(--bg)}
 .icon-btn{width:40px;height:40px;border-radius:999px;border:1px solid var(--line2);background:none;display:grid;place-items:center}
 .icon-btn svg{width:20px;height:20px}
-@media (max-width:980px){.nav{display:none}.tools{margin-left:auto}}
+@media (max-width:1160px){.nav{display:none}.tools{margin-left:auto}}
 
 /* hero */
 .hero{position:relative;padding:72px 0 88px;overflow:hidden}
@@ -281,6 +281,32 @@ select option{color:#16161D;background:#fff}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{padding:0 0 18px;color:var(--muted)}
 
+/* why */
+#why{border-top:1px solid var(--line)}
+.skills{grid-template-columns:repeat(4,1fr)}
+.skill{display:flex;flex-direction:column;gap:12px}
+.skill .ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:var(--coral-soft);color:var(--coral)}
+.skill:nth-child(even) .ic{background:var(--lime-soft);color:var(--text)}
+.skill .ic svg{width:26px;height:26px}
+.skill h3{font-family:var(--display);font-size:18px;font-weight:700;line-height:1.25}
+.skill p{color:var(--muted);font-size:15px}
+.map{margin-top:16px;padding:28px}
+.map h3{font-family:var(--display);font-size:clamp(20px,2.6vw,26px);line-height:1.2;margin-bottom:8px}
+.map-head p{color:var(--muted);font-size:16px;max-width:720px}
+.map-cols,.map-rows li{display:grid;grid-template-columns:1fr 36px 1.35fr;gap:14px;align-items:center}
+.map-cols{margin:24px 0 10px;padding:0 18px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.map-rows{list-style:none;display:grid;gap:10px}
+.map-rows li{padding:14px 18px;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
+.map-rows .a{font-weight:700;font-size:16px}
+.map-rows .arr{display:grid;place-items:center;color:var(--coral)}
+.map-rows .arr svg{width:22px;height:22px}
+.map-rows .b{color:var(--muted);font-size:15px}
+@media (max-width:980px){.skills{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.skills{grid-template-columns:1fr;gap:12px}.skill{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;align-items:start;padding:18px}.skill .ic{grid-row:span 2;width:44px;height:44px;border-radius:13px}.skill .ic svg{width:22px;height:22px}.skill h3{font-size:16px;align-self:center}.skill p{font-size:14px}.map{padding:20px}.map-cols{display:none}
+  .map-rows li{grid-template-columns:1fr;gap:6px}.map-rows .arr{display:none}
+  .map-rows .a::before,.map-rows .b::before{content:attr(data-l);display:block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-bottom:2px}
+  .map-rows .b{padding-top:8px;border-top:1px dashed var(--line2)}}
+
 /* footer */
 footer{padding:48px 0;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
@@ -302,6 +328,7 @@ footer p{color:var(--muted);font-size:14px}
       <span class="logo-mark">αZ</span><span class="logo-text" data-i18n="logo"></span>
     </a>
     <nav class="nav" aria-label="Menu">
+      <a href="#why" data-i18n="nav_why"></a>
       <a href="#task" data-i18n="nav_task"></a>
       <a href="#problems" data-i18n="nav_problems"></a>
       <a href="#deliver" data-i18n="nav_deliver"></a>
@@ -367,6 +394,27 @@ footer p{color:var(--muted);font-size:14px}
       <span class="sticker s2" data-i18n="sticker2"></span>
       <span class="sticker s3" data-i18n="sticker3"></span>
     </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="s" id="why">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow" data-i18n="why_eyebrow"></span>
+      <h2 data-i18n="why_title"></h2>
+      <p data-i18n="why_sub"></p>
+    </div>
+    <div class="grid skills" id="skills"></div>
+    <div class="card map">
+      <div class="map-head">
+        <h3 data-i18n="map_title"></h3>
+        <p data-i18n="map_sub"></p>
+      </div>
+      <div class="map-cols" aria-hidden="true"><span data-i18n="map_c1"></span><span></span><span data-i18n="map_c2"></span></div>
+      <ol class="map-rows" id="mapRows"></ol>
+    </div>
+    <div class="note lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span data-i18n="why_note"></span></div>
   </div>
 </section>
 
@@ -579,6 +627,13 @@ ru:{
   chip1:'Для учеников всех курсов', chip2:'Один или вдвоём', chip3:'ИИ можно', chip4:'Приз — Marwin 10 000 ₸',
   mock_file:'мой-стартап.pptx', mock_title:'Проблема', mock_s1:'факт со ссылкой', mock_s2:'человека опрошено',
   sticker1:'2 факта', sticker2:'защита 3 мин', sticker3:'идея!',
+  nav_why:'Зачем',
+  why_eyebrow:'Зачем этот конкурс', why_title:'Код — это ответ. Сначала найди вопрос',
+  why_sub:'Сильного программиста ценят не за то, как быстро он печатает код, а за то, что он понимает, какую проблему этот код решает. С ИИ код пишется за минуты — а заметить проблему, разобраться в ней и выбрать правильное решение может только человек. Этот конкурс тренирует именно эти навыки.',
+  map_title:'Это и есть работа программиста',
+  map_sub:'Каждый день разработчик проходит один и тот же путь: разбирается в задаче, ищет причину, выбирает решение и показывает результат. В конкурсе ты пройдёшь этот путь на настоящей проблеме.',
+  map_c1:'В конкурсе', map_c2:'В работе программиста',
+  why_note:'Эти навыки пригодятся, кем бы ты ни стал — программистом, предпринимателем, инженером или учёным. Начать тренировать их можно уже сейчас.',
   task_eyebrow:'Задание', task_title:'3 шага до своего стартапа',
   task_sub:'Не нужно быть программистом-профи. Главное — серьёзно разобраться в проблеме и придумать, как помочь людям.',
   courses_title:'Что можно сделать на твоём курсе',
@@ -631,6 +686,13 @@ kz:{
   chip1:'Барлық курс оқушыларына', chip2:'Жалғыз немесе екеуге', chip3:'ЖИ-ді қолдануға болады', chip4:'Жүлде — Marwin 10 000 ₸',
   mock_file:'менің-стартапым.pptx', mock_title:'Мәселе', mock_s1:'сілтемесі бар факт', mock_s2:'адамнан сұралды',
   sticker1:'2 факт', sticker2:'қорғау 3 мин', sticker3:'идея!',
+  nav_why:'Не үшін',
+  why_eyebrow:'Бұл байқау не үшін', why_title:'Код — бұл жауап. Алдымен сұрақты тап',
+  why_sub:'Мықты бағдарламашыны кодты қаншалықты жылдам жазатыны үшін емес, сол код қандай мәселені шешетінін түсінетіні үшін бағалайды. ЖИ-мен код бірнеше минутта жазылады — ал мәселені байқап, оны терең түсініп, дұрыс шешім таңдау тек адамның қолынан келеді. Бұл байқау дәл осы дағдыларды жаттықтырады.',
+  map_title:'Бағдарламашының жұмысы дәл осы',
+  map_sub:'Әзірлеуші күн сайын бір жолдан өтеді: тапсырманы түсінеді, себебін іздейді, шешім таңдайды және нәтижесін көрсетеді. Байқауда сен бұл жолды нақты мәселе арқылы өтесің.',
+  map_c1:'Байқауда', map_c2:'Бағдарламашының жұмысында',
+  why_note:'Бұл дағдылар кім болсаң да керек болады — бағдарламашы, кәсіпкер, инженер немесе ғалым. Оларды жаттықтыруды дәл қазір бастауға болады.',
   task_eyebrow:'Тапсырма', task_title:'Өз стартапыңа дейін 3 қадам',
   task_sub:'Кәсіби бағдарламашы болу міндетті емес. Ең бастысы — мәселені шын мәнінде түсініп, адамдарға қалай көмектесуге болатынын ойлап табу.',
   courses_title:'Өз курсыңда не жасауға болады',
@@ -683,6 +745,11 @@ const ICONS = {
   chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M10 8.5l4 4M14 8.5l-4 4"/>',
   dice:'<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01" stroke-width="3"/>',
   compass:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+  eye:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 12.5V11M10.5 12.5V8.5M13 12.5V10"/>',
+  bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2h5c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3z"/>',
+  mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
   plus:'<path d="M12 5v14M5 12h14"/>',
   sun:'<circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>',
   moon:'<path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/>'
@@ -700,6 +767,23 @@ steps:[
    kz:['Шешім ойлап тап және көрсет','Курста үйреніп жүрген нәрсеңмен сайт, бот, қосымша немесе ойын жаса. Үлгермесең — оның қалай көрінетінін салып көрсет.']}
 ],
 courses:{ru:['CS50','Мобильная разработка','Геймдев','Веб-разработка','Бэкенд'], kz:['CS50','Мобильді әзірлеу','Геймдев','Веб-әзірлеу','Бэкенд']},
+skills:[
+  {icon:'eye', ru:['Видеть проблемы','Замечать, что вокруг работает плохо и кому от этого трудно. С этого начинается любой полезный продукт.'],
+               kz:['Мәселені байқау','Айналада не дұрыс жұмыс істемейтінін және бұдан кімге қиын екенін байқау. Кез келген пайдалы өнім осыдан басталады.']},
+  {icon:'search', ru:['Анализировать','Искать факты, проверять источники, спрашивать людей. Отличать «мне кажется» от «я знаю».'],
+               kz:['Талдау','Факт іздеу, дереккөзді тексеру, адамдардан сұрау. «Маған солай сияқты» мен «мен білемін» дегенді ажырату.']},
+  {icon:'bulb', ru:['Находить решение','Придумать несколько вариантов, сравнить их и выбрать тот, который правда поможет людям.'],
+               kz:['Шешім табу','Бірнеше нұсқа ойлап, оларды салыстыру және адамдарға шынымен көмектесетінін таңдау.']},
+  {icon:'mic', ru:['Объяснять свою идею','Коротко и понятно рассказать, что ты придумал и почему. Это нужно в команде, на собеседовании и на защите проекта.'],
+               kz:['Идеяңды түсіндіру','Не ойлап тапқаныңды және неге екенін қысқа әрі түсінікті айту. Бұл командада, сұхбатта және жоба қорғауда керек.']}
+],
+map:[
+  {ru:['Выбираешь проблему','Понимаешь задачу: что на самом деле нужно людям и зачем'], kz:['Мәселе таңдайсың','Тапсырманы түсінесің: адамдарға шын мәнінде не керек және не үшін']},
+  {ru:['Ищешь факты и спрашиваешь людей','Собираешь требования и ищешь причину бага, а не гадаешь'], kz:['Факт іздеп, адамдардан сұрайсың','Талаптарды жинайсың, қатенің (багтың) себебін болжамай, іздеп табасың']},
+  {ru:['Смотришь, кто уже решает','Изучаешь готовые решения и библиотеки, чтобы не изобретать велосипед'], kz:['Мұны кім шешіп жатқанын қарайсың','Велосипедті қайта ойлап таппау үшін дайын шешімдер мен кітапханаларды зерттейсің']},
+  {ru:['Придумываешь решение','Проектируешь и пишешь код'], kz:['Шешім ойлап табасың','Жобалап, код жазасың']},
+  {ru:['Защищаешь идею за 3 минуты','Показываешь работу команде, заказчику или на собеседовании'], kz:['Идеяңды 3 минутта қорғайсың','Жұмысыңды командаға, тапсырыс берушіге немесе сұхбатта көрсетесің']}
+],
 make:{ru:['программа на Python или проект в Scratch','приложение во FlutterFlow','обучающая игра','сайт или онлайн-сервис','Telegram-бот'],
       kz:['Python-дағы бағдарлама немесе Scratch-тағы жоба','FlutterFlow-дағы қосымша','оқыту ойыны','сайт немесе онлайн-сервис','Telegram-бот']},
 problems:[
@@ -836,6 +920,8 @@ function render(){
   $('#steps').innerHTML = DATA.steps.map((s,i) => { const d = s[lang];
     const body = Array.isArray(d[1]) ? `<ul>${d[1].map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(d[1])}</p>`;
     return `<div class="card step"><div class="num">0${i+1}</div><h3>${esc(d[0])}</h3>${body}</div>`; }).join('');
+  $('#skills').innerHTML = DATA.skills.map(s => `<div class="card skill"><div class="ic">${svg(s.icon)}</div><h3>${esc(s[lang][0])}</h3><p>${esc(s[lang][1])}</p></div>`).join('');
+  $('#mapRows').innerHTML = DATA.map.map(m => `<li><span class="a" data-l="${esc(t('map_c1'))}">${esc(m[lang][0])}</span><span class="arr">${svg('arrow')}</span><span class="b" data-l="${esc(t('map_c2'))}">${esc(m[lang][1])}</span></li>`).join('');
   $('#courses').innerHTML = DATA.courses[lang].map((c,i) => `<div class="course"><b>${esc(c)}</b><span>${esc(DATA.make[lang][i])}</span></div>`).join('');
 
   $('#problemCards').innerHTML = DATA.problems.map(p => { const d = p[lang];
