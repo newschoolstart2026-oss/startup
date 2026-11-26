@@ -13,11 +13,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://newschoolstart2026-oss.github.io/startup/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0D0E13">
+<meta name="theme-color" content="#03232A">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF6B47'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='800' text-anchor='middle' fill='%23FFFBF5'%3E%CE%B1Z%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#0D0E13; --bg2:#13151D; --card:#171A24; --card2:#1D2130;
@@ -316,6 +316,28 @@ footer p{color:var(--muted);font-size:14px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);visibility:hidden;z-index:100;max-width:min(92vw,520px);padding:14px 20px;border-radius:16px;background:var(--text);color:var(--bg);font-weight:700;box-shadow:var(--shadow);transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
 .toast.show{transform:translate(-50%,0);visibility:visible}
 #confetti{position:fixed;inset:0;pointer-events:none;z-index:99}
+
+/* ===== Дизайн «Степь»: бирюза + золото, казахский орнамент ===== */
+:root{--bg:#03232A;--bg2:#052D36;--card:#083640;--card2:#0B414D;--line:rgba(200,240,245,.12);--line2:rgba(200,240,245,.26);
+ --text:#F2FBFC;--muted:rgba(242,251,252,.76);--faint:rgba(242,251,252,.58);
+ --coral:#FEC50C;--coral-soft:rgba(254,197,12,.14);--on-coral:#1E1600;--lime:#22C3DA;--lime-soft:rgba(34,195,218,.16);--on-lime:#002A31;
+ --radius:26px;--display:'Montserrat',system-ui,sans-serif;--body:'Golos Text',system-ui,sans-serif;--shadow:0 24px 60px rgba(0,20,25,.5)}
+[data-theme="light"]{--bg:#F4FBFC;--bg2:#E3F4F6;--card:#FFFFFF;--card2:#F0FAFB;--line:rgba(3,50,60,.12);--line2:rgba(3,50,60,.25);
+ --text:#062A31;--muted:rgba(6,42,49,.75);--faint:rgba(6,42,49,.58);--coral:#0B8399;--coral-soft:rgba(11,131,153,.10);--on-coral:#FFFFFF;
+ --lime:#FEC50C;--lime-soft:rgba(254,197,12,.20);--on-lime:#1E1600;--shadow:0 20px 50px rgba(3,50,60,.12)}
+.grid-bg{opacity:.32;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27120%27%20height%3D%27120%27%20viewBox%3D%270%200%20120%20120%27%3E%3Cdefs%3E%3Cg%20id%3D%27h%27%3E%3Cpath%20d%3D%27M60%2060V40c0-10-10-15-16-9-5%205-1%2012%205%2010%203-1%203-6%200-7%27%2F%3E%3Cpath%20d%3D%27M60%2040c0-10%2010-15%2016-9%205%205%201%2012-5%2010-3-1-3-6%200-7%27%2F%3E%3C%2Fg%3E%3C%2Fdefs%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23FEC50C%27%20stroke-width%3D%272.2%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cuse%20href%3D%27%23h%27%2F%3E%3Cuse%20href%3D%27%23h%27%20transform%3D%27rotate%2890%2060%2060%29%27%2F%3E%3Cuse%20href%3D%27%23h%27%20transform%3D%27rotate%28180%2060%2060%29%27%2F%3E%3Cuse%20href%3D%27%23h%27%20transform%3D%27rotate%28270%2060%2060%29%27%2F%3E%3Cpath%20d%3D%27M60%2054l6%206-6%206-6-6z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-size:120px 120px;mask-image:radial-gradient(ellipse 55% 75% at 78% 45%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 55% 75% at 78% 45%,#000 30%,transparent 75%)}
+[data-theme="light"] .grid-bg{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27120%27%20height%3D%27120%27%20viewBox%3D%270%200%20120%20120%27%3E%3Cdefs%3E%3Cg%20id%3D%27h%27%3E%3Cpath%20d%3D%27M60%2060V40c0-10-10-15-16-9-5%205-1%2012%205%2010%203-1%203-6%200-7%27%2F%3E%3Cpath%20d%3D%27M60%2040c0-10%2010-15%2016-9%205%205%201%2012-5%2010-3-1-3-6%200-7%27%2F%3E%3C%2Fg%3E%3C%2Fdefs%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%230B8399%27%20stroke-width%3D%272.2%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cuse%20href%3D%27%23h%27%2F%3E%3Cuse%20href%3D%27%23h%27%20transform%3D%27rotate%2890%2060%2060%29%27%2F%3E%3Cuse%20href%3D%27%23h%27%20transform%3D%27rotate%28180%2060%2060%29%27%2F%3E%3Cuse%20href%3D%27%23h%27%20transform%3D%27rotate%28270%2060%2060%29%27%2F%3E%3Cpath%20d%3D%27M60%2054l6%206-6%206-6-6z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");opacity:.22}
+.glow{background:radial-gradient(380px 380px at 82% 24%,rgba(254,197,12,.24),transparent 65%),radial-gradient(640px 420px at 8% 92%,var(--lime-soft),transparent 70%)}
+.hero h1{font-weight:900;letter-spacing:-.035em}
+.hero h1 .l2{background:var(--coral);color:var(--on-coral);transform:none;border-radius:999px;padding:.12em .55em .18em}
+.head h2{font-weight:900;letter-spacing:-.03em}
+.mock{transform:rotate(-2deg);animation:none}.s1{transform:rotate(6deg)}
+.problem .ic,.skill .ic{border-radius:50%}
+.note{background:var(--card);border:1px solid var(--line2);border-left:4px solid var(--coral)}
+.note svg{color:var(--coral)}.note.lime{background:var(--card);border-color:var(--line2);border-left-color:var(--lime)}.note.lime svg{color:var(--lime)}
+[data-theme="light"] .note.lime svg{color:#A57E00}
+.video-card,.prize-main{background:linear-gradient(135deg,var(--coral-soft),var(--card) 60%)}
+@media (max-width:900px){.grid-bg{mask-image:radial-gradient(ellipse 70% 40% at 100% 0,#000 20%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse 70% 40% at 100% 0,#000 20%,transparent 70%)}}
 </style>
 </head>
 <body>
@@ -624,7 +646,7 @@ ru:{
   hero_lead:'Найди настоящую проблему, разберись в ней и придумай, как её решить. Как основатель настоящего стартапа — за 2 недели.',
   hero_cta1:'Как участвовать', hero_cta2:'Выбрать проблему',
   cd_label:'До сдачи работ', cd_d:'дн', cd_h:'ч', cd_m:'мин', cd_s:'сек', cd_closed:'Приём работ закрыт. Итоги — 15 декабря',
-  chip1:'Для учеников всех курсов', chip2:'Один или вдвоём', chip3:'ИИ можно', chip4:'Приз — Marwin 10 000 ₸',
+  chip1:'Для учеников всех курсов', chip2:'Один или вдвоём', chip3:'ИИ можно', chip4:'Приз — Marwin 10 000 ₸',
   mock_file:'мой-стартап.pptx', mock_title:'Проблема', mock_s1:'факт со ссылкой', mock_s2:'человека опрошено',
   sticker1:'2 факта', sticker2:'защита 3 мин', sticker3:'идея!',
   nav_why:'Зачем',
@@ -655,7 +677,7 @@ ru:{
   sc_note:'<b>Своими словами — это главное.</b> Пользоваться ИИ можно, но если на защите текст просто читается с экрана, баллов будет меньше.',
   dates_eyebrow:'Сроки', dates_title:'27 ноября – 15 декабря', now:'сейчас',
   prize_eyebrow:'Призы', prize_title:'Что получат участники',
-  prize_main_t:'Сертификат Marwin на 10 000 ₸', prize_main_d:'Победителю — подарочный сертификат в Marwin на 10 000 ₸. Что купить — выберешь сам.',
+  prize_main_t:'Сертификат Marwin на 10 000 ₸', prize_main_d:'Победителю — подарочный сертификат в Marwin на 10 000 ₸. Что купить — выберешь сам.',
   prize_all_t:'Сертификат каждому участнику', prize_all_d:'Каждый, кто сдал работу, получит именной сертификат в портфолио. Лучшие проекты покажем в Instagram Alfa Z — только с разрешения родителей.',
   submit_eyebrow:'Сдать работу', submit_title:'Отправь свой проект', submit_sub:'До 10 декабря, 23:59 по времени Астаны. Работа сразу попадёт к жюри.',
   f_name:'Имя и фамилия', f_name_ph:'Например: Аружан Серикова', f_name_hint:'Если вы вдвоём — напиши оба имени через запятую.',
@@ -683,7 +705,7 @@ kz:{
   hero_lead:'Нағыз мәселені тап, оны терең зертте және қалай шешуге болатынын ойлап тап. Нағыз стартап негізін қалаушыдай — 2 аптада.',
   hero_cta1:'Қалай қатысу керек', hero_cta2:'Мәселе таңдау',
   cd_label:'Жұмыс тапсыруға дейін', cd_d:'күн', cd_h:'сағ', cd_m:'мин', cd_s:'сек', cd_closed:'Жұмыс қабылдау жабылды. Қорытынды — 15 желтоқсанда',
-  chip1:'Барлық курс оқушыларына', chip2:'Жалғыз немесе екеуге', chip3:'ЖИ-ді қолдануға болады', chip4:'Жүлде — Marwin 10 000 ₸',
+  chip1:'Барлық курс оқушыларына', chip2:'Жалғыз немесе екеуге', chip3:'ЖИ-ді қолдануға болады', chip4:'Жүлде — Marwin 10 000 ₸',
   mock_file:'менің-стартапым.pptx', mock_title:'Мәселе', mock_s1:'сілтемесі бар факт', mock_s2:'адамнан сұралды',
   sticker1:'2 факт', sticker2:'қорғау 3 мин', sticker3:'идея!',
   nav_why:'Не үшін',
@@ -714,7 +736,7 @@ kz:{
   sc_note:'<b>Өз сөзіңмен айту — ең бастысы.</b> ЖИ-ді қолдануға болады, бірақ қорғауда мәтін экраннан жай ғана оқылса, ұпай аз болады.',
   dates_eyebrow:'Мерзім', dates_title:'27 қараша – 15 желтоқсан', now:'қазір',
   prize_eyebrow:'Жүлделер', prize_title:'Қатысушылар не алады',
-  prize_main_t:'Marwin-ге 10 000 ₸ сертификат', prize_main_d:'Жеңімпазға — Marwin дүкеніне 10 000 ₸ сыйлық сертификаты. Не сатып алатыныңды өзің таңдайсың.',
+  prize_main_t:'Marwin-ге 10 000 ₸ сертификат', prize_main_d:'Жеңімпазға — Marwin дүкеніне 10 000 ₸ сыйлық сертификаты. Не сатып алатыныңды өзің таңдайсың.',
   prize_all_t:'Әр қатысушыға сертификат', prize_all_d:'Жұмысын тапсырған әр қатысушы портфолиосына есімді сертификат алады. Үздік жобаларды Alfa Z Instagram-ында көрсетеміз — тек ата-ананың рұқсатымен.',
   submit_eyebrow:'Жұмыс тапсыру', submit_title:'Жобаңды жібер', submit_sub:'10 желтоқсан, Астана уақытымен 23:59-ға дейін. Жұмыс бірден қазыларға түседі.',
   f_name:'Аты-жөні', f_name_ph:'Мысалы: Аружан Серікова', f_name_hint:'Екеу болсаңдар — екі есімді үтір арқылы жаз.',
@@ -903,7 +925,7 @@ function toast(msg){
 function applyTheme(th){
   document.documentElement.setAttribute('data-theme', th);
   $('#themeIcon').innerHTML = th === 'dark' ? ICONS.sun : ICONS.moon;
-  document.querySelector('meta[name=theme-color]').setAttribute('content', th === 'dark' ? '#0D0E13' : '#FFF7EE');
+  document.querySelector('meta[name=theme-color]').setAttribute('content', th === 'dark' ? '#03232A' : '#F4FBFC');
   store.set('st_theme', th);
 }
 $('#themeBtn').addEventListener('click', () => applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
@@ -939,8 +961,8 @@ function render(){
   $('#recCards').innerHTML = DATA.rec.map(r => `<div class="card rec"><span class="tag">${esc(r.tag)}</span><p>${r[lang]}</p></div>`).join('');
   $('#shareCards').innerHTML = DATA.share.map(s => `<div class="card share"><h3>${esc(s.name)}</h3><ol>${s[lang].map(x => `<li>${x}</li>`).join('')}</ol></div>`).join('');
 
-  const shades = ['var(--coral)','color-mix(in srgb,var(--coral) 62%,var(--card))','var(--lime)','color-mix(in srgb,var(--lime) 60%,var(--card))','var(--line2)'];
-  const inks = ['var(--on-coral)','var(--text)','var(--on-lime)','var(--text)','var(--text)'];
+  const shades = ['var(--coral)','color-mix(in srgb,var(--coral) 45%,#FFFFFF)','var(--lime)','color-mix(in srgb,var(--lime) 60%,var(--card))','var(--line2)'];
+  const inks = ['var(--on-coral)','#06242B','var(--on-lime)','var(--text)','var(--text)'];
   $('#scoreBar').innerHTML = DATA.score.map((c,i) => `<div style="flex:${c.pts};background:${shades[i]};color:${inks[i]}">${c.pts}</div>`).join('');
   $('#scoreCards').innerHTML = DATA.score.map((c,i) => `<div class="card crit"><div class="pts" style="color:${i<2?'var(--coral)':'var(--text)'}">${c.pts}<small>/100</small></div><h3>${esc(c[lang][0])}</h3><ul>${c[lang][1].map(li => `<li>${esc(li)}</li>`).join('')}</ul></div>`).join('');
 
@@ -987,7 +1009,7 @@ function confetti(){
   const c = $('#confetti'), x = c.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1);
   c.width = innerWidth*dpr; c.height = innerHeight*dpr; x.setTransform(dpr,0,0,dpr,0,0);
   const css = getComputedStyle(document.documentElement);
-  const cols = [css.getPropertyValue('--coral'), css.getPropertyValue('--lime'), '#FFF4E8', '#7CC7FF', '#FFB86B'];
+  const cols = [css.getPropertyValue('--coral'), css.getPropertyValue('--lime'), '#FFFFFF', '#00AFCA', '#FFE08A'];
   const P = Array.from({length:160}, () => ({x:innerWidth/2, y:innerHeight*0.35, vx:(Math.random()-.5)*16, vy:Math.random()*-14-4, r:Math.random()*6+4, a:Math.random()*6, va:(Math.random()-.5)*.3, c:cols[Math.floor(Math.random()*cols.length)]}));
   let f = 0;
   (function step(){
